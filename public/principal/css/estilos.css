@@ -1,0 +1,35 @@
+.input {
+    width: 100%;
+    border: none;
+    background: white;
+    padding: 15px;
+    border-bottom: 2px solid rgb(200, 200, 215);
+    border-right: 2px solid rgb(200, 200, 215);
+    border-radius: 6px;
+    color: rgb(30, 30, 40) !important;
+    font-weight: 500;
+    font-size: 17px;
+    margin-bottom: -5px;
+    outline: none !important;
+    transition: all 0.3s ease;
+}
+.input:focus {
+    border-bottom: 2px solid rgb(70, 130, 230);
+    border-right: 2px solid rgb(70, 130, 230);
+    box-shadow: 0 2px 8px rgba(70, 130, 230, 0.15);
+}
+
+.input::placeholder {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.error__text {
+    color: #d32f2f;
+    font-size: 12px;
+    padding-left: 10px;
+}
+
+.input__select {
+    font-size: 17px;
+}
